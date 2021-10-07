@@ -1,1 +1,1 @@
-Welcome to the wut wiki!
+This wiki is the documentation of what.
