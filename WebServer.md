@@ -10,5 +10,5 @@ def entrypoint(req):
 
 wut.WebServer(entrypoint)
 ```
-`wut.WebServer(entrypoint,host='0.0.0.0',port=8080)`
-  `entrypoint` is the function called every time a request is made to a url
+`wut.WebServer(entrypoint,host='0.0.0.0',port=8080)` <br>
+&nbsp;&nbsp;`entrypoint` is the function called every time a request is made to a url
